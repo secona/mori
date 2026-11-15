@@ -59,6 +59,14 @@ in
       defaultEditor = true;
 
       extraConfigLua = ''
+        vim.filetype.add({
+          extension = {
+            hlsl = "hlsl",
+            hlsli = "hlsl",
+            fx = "hlsl",
+          },
+        })
+
         require('mini.files').setup({
           windows = {
             preview = true,
