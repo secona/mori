@@ -2,6 +2,7 @@
   lib,
   pkgs,
   config,
+  inputs,
   ...
 }:
 {
@@ -14,6 +15,6 @@
 
   config = lib.mkIf config.dev.tools.codex.enable {
     programs.codex.enable = true;
-    programs.codex.package = pkgs.llm-agents.codex;
+    programs.codex.package = inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.codex;
   };
 }
