@@ -31,6 +31,7 @@
     ./notifications/dunst.nix
     ./notifications/swaync.nix
 
+    ./socials/chatgpt.nix
     ./socials/discord.nix
     ./socials/beeper.nix
     ./socials/zoom-us.nix
