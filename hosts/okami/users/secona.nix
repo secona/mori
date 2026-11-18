@@ -57,6 +57,7 @@
       };
 
       socials = {
+        chatgpt.enable = true;
         discord.enable = true;
         # zoom-us.enable = true;
       };
