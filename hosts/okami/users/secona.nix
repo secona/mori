@@ -57,7 +57,7 @@
       };
 
       socials = {
-        # discord.enable = true;
+        discord.enable = true;
         # zoom-us.enable = true;
       };
 
