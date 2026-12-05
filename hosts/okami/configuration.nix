@@ -132,6 +132,7 @@
     enableDefaultPackages = true;
 
     packages = with pkgs; [
+      corefonts
       nerd-fonts.jetbrains-mono
       noto-fonts-cjk-sans
       noto-fonts-cjk-serif
