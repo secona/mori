@@ -19,9 +19,9 @@
       enable = true;
       settings = {
         gui.nerdFontsVersion = 3;
-        git.pagers = [
+        git.diffRenderers = [
           {
-            pager = "${pkgs.delta}/bin/delta --dark --paging=never";
+            command = "${pkgs.delta}/bin/delta --dark --paging=never";
           }
         ];
       };
