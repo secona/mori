@@ -47,6 +47,7 @@
   };
 
   services.automatic-timezoned.enable = true;
+  services.gvfs.enable = true;
 
   i18n = {
     defaultLocale = "en_US.UTF-8";
