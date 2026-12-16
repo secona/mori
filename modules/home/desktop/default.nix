@@ -43,6 +43,7 @@
     ./terminals/kitty.nix
     ./terminals/ghostty.nix
 
+    ./games/kpat.nix
     ./games/minecraft.nix
 
     ./launcher/wofi.nix
