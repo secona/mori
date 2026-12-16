@@ -16,12 +16,24 @@
     };
   };
 
-  config = lib.mkIf config.desktop.ui.catppuccin.enable {
-    catppuccin = {
-      flavor = "mocha";
-      enable = true;
-      cursors.enable = true;
-      cursors.accent = "dark";
-    };
-  };
+  config = lib.mkMerge [
+    {
+      catppuccin = {
+        enable = lib.mkDefault true;
+        autoEnable = lib.mkDefault config.desktop.ui.catppuccin.enable;
+      };
+
+      home.pointerCursor.enable = lib.mkIf (
+        config.catppuccin.enable && config.catppuccin.cursors.enable
+      ) (lib.mkDefault true);
+    }
+
+    (lib.mkIf config.desktop.ui.catppuccin.enable {
+      catppuccin = {
+        flavor = "mocha";
+        cursors.enable = true;
+        cursors.accent = "dark";
+      };
+    })
+  ];
 }

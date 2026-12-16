@@ -17,28 +17,36 @@
     };
   };
 
-  config = lib.mkIf config.nixos.programs.misc.fcitx5.enable {
-    i18n.inputMethod = {
-      enable = true;
-      type = "fcitx5";
-      fcitx5.addons = with pkgs; [
-        fcitx5-mozc
-        fcitx5-gtk
-      ];
-      fcitx5.waylandFrontend = true;
-    };
+  config = lib.mkMerge [
+    {
+      catppuccin = {
+        enable = lib.mkDefault true;
+        autoEnable = lib.mkDefault config.nixos.programs.misc.fcitx5.enable;
+      };
+    }
 
-    catppuccin = {
-      enable = true;
-      flavor = "mocha";
-      fcitx5.enable = true;
-    };
+    (lib.mkIf config.nixos.programs.misc.fcitx5.enable {
+      i18n.inputMethod = {
+        enable = true;
+        type = "fcitx5";
+        fcitx5.addons = with pkgs; [
+          fcitx5-mozc
+          fcitx5-gtk
+        ];
+        fcitx5.waylandFrontend = true;
+      };
 
-    environment.sessionVariables = {
-      GTK_IM_MODULE = "fcitx";
-      QT_IM_MODULE = "fcitx";
-      XMODIFIERS = "@im=fcitx";
-      SDL_IM_MODULE = "fcitx";
-    };
-  };
+      catppuccin = {
+        flavor = "mocha";
+        fcitx5.enable = true;
+      };
+
+      environment.sessionVariables = {
+        GTK_IM_MODULE = "fcitx";
+        QT_IM_MODULE = "fcitx";
+        XMODIFIERS = "@im=fcitx";
+        SDL_IM_MODULE = "fcitx";
+      };
+    })
+  ];
 }

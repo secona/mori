@@ -14,6 +14,7 @@
   config = lib.mkIf config.cli.tools.yazi.enable {
     programs.yazi = {
       enable = true;
+      shellWrapperName = lib.mkDefault "yy";
     };
   };
 }
