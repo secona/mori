@@ -75,6 +75,7 @@
       };
 
       games = {
+        kpat.enable = true;
         # minecraft.enable = true;
       };
 
