@@ -10,7 +10,7 @@
 
   config = lib.mkIf config.desktop.socials.chatgpt.enable {
     home.packages = [
-      (pkgs.unstable.callPackage "${inputs.chatgpt-desktop}/package.nix" { })
+      inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.chatgpt
     ];
   };
 }
