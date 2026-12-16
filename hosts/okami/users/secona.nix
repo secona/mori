@@ -44,7 +44,7 @@
       };
 
       files = {
-        dolphin.enable = true;
+        luciole.enable = true;
       };
 
       terminals = {
