@@ -44,12 +44,6 @@
     # coding agents
     llm-agents.url = "github:numtide/llm-agents.nix";
 
-    # Linux packaging for the official ChatGPT desktop app
-    chatgpt-desktop = {
-      url = "github:csoftware-arigpt/nixos-chatgpt";
-      flake = false;
-    };
-
     noctalia = {
       url = "github:noctalia-dev/noctalia-shell";
       inputs.nixpkgs.follows = "nixpkgs";

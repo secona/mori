@@ -50,22 +50,6 @@
         "type": "github"
       }
     },
-    "chatgpt-desktop": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794956136,
-        "narHash": "sha256-0nb8mCUMX8/jtyadi5TfqW/G3m6rH3jFV4CWWHEvtgU=",
-        "owner": "csoftware-arigpt",
-        "repo": "nixos-chatgpt",
-        "rev": "dd6fcc8db1ed67053d5599febe4d48351e2c1d88",
-        "type": "github"
-      },
-      "original": {
-        "owner": "csoftware-arigpt",
-        "repo": "nixos-chatgpt",
-        "type": "github"
-      }
-    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib"
@@ -404,7 +388,6 @@
     "root": {
       "inputs": {
         "catppuccin": "catppuccin",
-        "chatgpt-desktop": "chatgpt-desktop",
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",
         "llm-agents": "llm-agents",
