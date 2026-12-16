@@ -11,6 +11,7 @@
 
     ./files/nemo.nix
     ./files/dolphin.nix
+    ./files/luciole.nix
 
     ./launcher/wofi.nix
 
