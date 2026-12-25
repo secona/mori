@@ -21,6 +21,7 @@
     ./media/miru.nix
     ./media/obs-studio.nix
     ./media/spotify-player.nix
+    ./media/spotify.nix
     ./media/vlc.nix
 
     ./misc/anki.nix
