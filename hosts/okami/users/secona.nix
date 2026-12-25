@@ -116,6 +116,7 @@
 
       tools = {
         devenv.enable = true;
+        gh.enable = true;
         lazygit.enable = true;
         codex.enable = true;
         pi.enable = true;
