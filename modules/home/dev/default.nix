@@ -14,6 +14,7 @@
     ./tools/devenv.nix
     ./tools/direnv.nix
     ./tools/gemini-cli.nix
+    ./tools/gh.nix
     ./tools/gh-dash.nix
     ./tools/lazygit.nix
     ./tools/nsys-ui.nix
