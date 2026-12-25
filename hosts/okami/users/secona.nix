@@ -71,6 +71,7 @@
       media = {
         vlc.enable = true;
         obs-studio.enable = true;
+        spotify.enable = true;
         # loupe.enable = true;
       };
 
